@@ -1,8 +1,8 @@
 class Ouranos < Formula
   desc "C++20 library for unstructured meshes in massively parallel environments"
   homepage "https://gitlab.inria.fr/jvanhare/ouranos"
-  url "https://gitlab.inria.fr/jvanhare/ouranos/-/archive/v2.0.0/ouranos-v2.0.0.tar.gz"
-  sha256 "7eba7f807542aeae384d8e4b6afe0f72f021cfd052cffdd75de493b2f55aacf5"
+  url "https://gitlab.inria.fr/jvanhare/ouranos/-/archive/v2.0.2/ouranos-v2.0.2.tar.gz"
+  sha256 "ea3e939fc0c2c0a6f75d888b43e5301db080d18ffa961cc8322281a0529c504d"
   license "LGPL-3.0-or-later"
 
   depends_on "cmake" => :build
